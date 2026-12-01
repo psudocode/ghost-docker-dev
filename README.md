@@ -1,5 +1,9 @@
 # Ghost Development Environment with Docker
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+![Ghost 5](https://img.shields.io/badge/Ghost-5-738a94)
+![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ed)
+
 A complete Docker-based development environment for Ghost theme development. This setup provides a containerized Ghost instance with easy theme mounting, database management, and development tools.
 
 ## 🚀 Features
@@ -12,6 +16,10 @@ A complete Docker-based development environment for Ghost theme development. Thi
 - **Helper Scripts**: Convenient bash script for common operations
 - **Health Checks**: Built-in container health monitoring
 
+## 🧰 Tech Stack
+
+Docker Compose · [Ghost 5](https://ghost.org) (official `ghost:5` image) · SQLite · [sqlite-web](https://github.com/coleifer/sqlite-web) (optional) · Bash helper scripts
+
 ## 📋 Prerequisites
 
 - [Docker](https://docs.docker.com/get-docker/)
@@ -22,15 +30,10 @@ A complete Docker-based development environment for Ghost theme development. Thi
 
 ### 1. Download or Clone
 
-Download this repository or clone it to your local machine:
+Clone the repository (or download and extract the ZIP, then `cd` into it):
 
 ```bash
-# If using git
-git clone <repository-url>
-cd ghost-docker-dev
-
-# Or download and extract the ZIP file
-# Then navigate to the extracted directory
+git clone https://github.com/psudocode/ghost-docker-dev.git
 cd ghost-docker-dev
 ```
 
@@ -188,7 +191,7 @@ docker cp ./backup-20231215.tar.gz ghost-dev:/tmp/
 docker-compose exec ghost tar -xzf /tmp/backup-20231215.tar.gz -C /var/lib/ghost/content
 ```
 
-## � Demo Content
+## 🎭 Demo Content
 
 ### Dummy Posts Import
 
@@ -212,7 +215,7 @@ This is especially useful for:
 - Demonstrating site functionality
 - Quick development setup with realistic data
 
-## �📁 Project Structure
+## 📁 Project Structure
 
 ```
 ghost-docker-dev/
